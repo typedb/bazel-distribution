@@ -47,7 +47,7 @@ class CrateAssembler : Callable<Unit> {
     @Option(names = ["--srcs"])
     lateinit var srcs: String
     private val srcsList: Array<File>
-        get() = if (srcs.isEmpty()) emptyArray() else srcs.split(";").map(::File).toTypedArray()
+        get() = if (srcs.isEpty()) emptyArray() else srcs.split(";").map(::File).toTypedArray()
 
     @Option(names = ["--deps"])
     lateinit var deps: String
