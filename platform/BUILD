@@ -14,7 +14,8 @@
 #
 
 load(":constraints.bzl", "constraint_arm64", "constraint_x86_64", "constraint_linux", "constraint_mac", "constraint_windows",
-     "constraint_linux_arm64", "constraint_linux_x86_64", "constraint_mac_arm64", "constraint_mac_x86_64", "constraint_win_x86_64")
+     "constraint_linux_arm64", "constraint_linux_x86_64", "constraint_mac_arm64", "constraint_mac_x86_64", "constraint_win_x86_64",
+     "constraint_win_arm64")
 
 config_setting(
     name = "is_linux",
@@ -66,6 +67,11 @@ config_setting(
     constraint_values = constraint_win_x86_64,
 )
 
+config_setting(
+    name = "is_windows_arm64",
+    constraint_values = constraint_win_arm64,
+)
+
 platform(
     name = "linux_arm64",
     constraint_values = constraint_linux_arm64,
@@ -89,4 +95,9 @@ platform(
 platform(
     name = "win_x86_64",
     constraint_values = constraint_win_x86_64,
+)
+
+platform(
+    name = "win_arm64",
+    constraint_values = constraint_win_arm64,
 )

@@ -38,3 +38,4 @@ constraint_linux_arm64 = constraint_linux + constraint_arm64
 constraint_mac_x86_64 = constraint_mac + constraint_x86_64
 constraint_mac_arm64 = constraint_mac + constraint_arm64
 constraint_win_x86_64 = constraint_windows + constraint_x86_64
+constraint_win_arm64 = constraint_windows + constraint_arm64
